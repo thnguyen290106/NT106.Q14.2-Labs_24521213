@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\NT106.Q14\\Code-NT106.Q14.2-Lab01_24521213\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1A919C9F-B527-407B-B9B2-EBFF658D86FB}|Code-NT106.Q14.2-Lab01_24521213.csproj|d:\\nt106.q14\\code-nt106.q14.2-lab01_24521213\\bai03.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A919C9F-B527-407B-B9B2-EBFF658D86FB}|Code-NT106.Q14.2-Lab01_24521213.csproj|solutionrelative:bai03.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A919C9F-B527-407B-B9B2-EBFF658D86FB}|Code-NT106.Q14.2-Lab01_24521213.csproj|d:\\nt106.q14\\code-nt106.q14.2-lab01_24521213\\bai03.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A919C9F-B527-407B-B9B2-EBFF658D86FB}|Code-NT106.Q14.2-Lab01_24521213.csproj|solutionrelative:bai03.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Bai03.cs",
+              "DocumentMoniker": "D:\\NT106.Q14\\Code-NT106.Q14.2-Lab01_24521213\\Bai03.cs",
+              "RelativeDocumentMoniker": "Bai03.cs",
+              "ToolTip": "D:\\NT106.Q14\\Code-NT106.Q14.2-Lab01_24521213\\Bai03.cs",
+              "RelativeToolTip": "Bai03.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAADwvzEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T06:08:50.878Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Bai03.Designer.cs",
+              "DocumentMoniker": "D:\\NT106.Q14\\Code-NT106.Q14.2-Lab01_24521213\\Bai03.Designer.cs",
+              "RelativeDocumentMoniker": "Bai03.Designer.cs",
+              "ToolTip": "D:\\NT106.Q14\\Code-NT106.Q14.2-Lab01_24521213\\Bai03.Designer.cs",
+              "RelativeToolTip": "Bai03.Designer.cs",
+              "ViewState": "AgIAAIIAAAAAAAAAAAAIwIcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T06:08:48.869Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
